@@ -566,7 +566,7 @@ Accéder a la route avec http://127.0.0.1:8000/api/exemple/hello
     volumes:
       - ./api-exemple:/var/www/html   # chemin du volume
     networks:
-      - greeny                        # nom du network
+      - lagitech                        # nom du network
 ```
 
 ## Ajout d'un sous module
@@ -582,7 +582,3 @@ git submodule add https://github.com/Thomas-Zabalo/Lagitech_front.git back/api-l
 ```
 
 ***
-
-## License
-
-Greeny - 2024-2025
