@@ -1,0 +1,6 @@
+[submodule "front/react"]
+	path = front/react
+	url = https://github.com/Thomas-Zabalo/Lagitech_front.git
+[submodule "back/api-laravel"]
+	path = back/api-laravel
+	url = https://github.com/Thomas-Zabalo/Lagitech_back.git
